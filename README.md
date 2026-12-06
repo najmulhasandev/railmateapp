@@ -113,11 +113,11 @@ Feedback, suggestions, and feature ideas are always welcome through GitHub Issue
 
 ## 📄 License
 
-Copyright © 2026 Najmul Hasan.
+© 2026 NAVICORE ONE Ltd. All rights reserved.
 
-All Rights Reserved.
+RailMate Bangladesh is a product of NAVICORE ONE Ltd. (registered in Bangladesh, RJSC Reg. No. C-215718/2026).
 
-This repository, its assets, designs, documentation, and associated materials may not be copied, redistributed, modified, or used commercially without written permission from the author.
+This repository, its assets, designs, documentation, and associated materials may not be copied, redistributed, modified, or used commercially without written permission from NAVICORE ONE Ltd.
 
 ---
 
